@@ -1,10 +1,10 @@
 /* Simulation : les barres se chargent, les mots arrivent avec elles */
 #bars li::before {
-  background:linear-gradient(var(--mint),var(--mint)) 0 0/0% 100% no-repeat var(--sage-92);
+  background:linear-gradient(var(--color-mint),var(--color-mint)) 0 0/0% 100% no-repeat var(--color-sage-92);
   transition:background-size var(--t,.4s) cubic-bezier(.3,.3,.5,1);
 }
 #bars .on::before {
-  background:linear-gradient(var(--mint),var(--mint)) 0 0/100% 100% no-repeat var(--sage-92);
+  background:linear-gradient(var(--color-mint),var(--color-mint)) 0 0/100% 100% no-repeat var(--color-sage-92);
 }
 #bars li span {
   display:block;

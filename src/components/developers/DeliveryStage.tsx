@@ -28,11 +28,11 @@ export const DeliveryStage = forwardRef<HTMLDivElement, DeliveryStageProps>(func
       <div className="tst" ref={refs.status}>
         <div role="status">
           <svg viewBox="0 0 32 32" aria-hidden="true">
-            <circle cx="16" cy="16" r="16" fill="var(--brand-tint)" />
+            <circle cx="16" cy="16" r="16" fill="var(--color-brand-tint)" />
             <path
               d="M10 16.5 14.5 21 22.5 11.5"
               fill="none"
-              stroke="var(--brand)"
+              stroke="var(--color-brand)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"

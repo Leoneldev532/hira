@@ -1,7 +1,7 @@
 /* Cadre : deux lignes verticales continues, une ligne horizontale entre les sections */
 .fr {
   border-inline:1px solid var(--line);
-  background:var(--white);
+  background:var(--color-white);
   overflow-x:clip;
 }
 .fr>section~section {
@@ -29,24 +29,24 @@
   justify-content:center;
   min-height:46px;
   padding:10px 14px;
-  border:1px solid var(--black);
-  background:var(--black);
-  color:var(--white);
+  border:1px solid var(--color-black);
+  background:var(--color-black);
+  color:var(--color-white);
   text-decoration:none;
 }
 .btn:hover {
-  background:var(--white);
-  color:var(--black);
+  background:var(--color-white);
+  color:var(--color-black);
 }
 .btn.l {
-  background:var(--white);
-  color:var(--black);
-  border-color:var(--white);
+  background:var(--color-white);
+  color:var(--color-black);
+  border-color:var(--color-white);
 }
 .btn.l:hover {
-  background:var(--black);
-  color:var(--white);
-  border-color:var(--black);
+  background:var(--color-black);
+  color:var(--color-white);
+  border-color:var(--color-black);
 }
 .txt {
   display:inline-flex;
@@ -73,7 +73,7 @@
   left:12px;
   top:12px;
   z-index:30;
-  background:var(--white);
+  background:var(--color-white);
   padding:10px;
 }
 .b {
@@ -83,7 +83,7 @@
   margin-left:10px;
   padding:10px 14px 24px;
   background:var(--g);
-  color:var(--white);
+  color:var(--color-white);
   border-radius:0 10px 10px 10px;
   font-size:15px;
   line-height:1.45;
@@ -108,14 +108,14 @@
 .b.me {
   align-self:flex-end;
   margin:0 10px 0 0;
-  background:var(--black);
+  background:var(--color-black);
   border-radius:10px 0 10px 10px;
 }
 .b.me::before {
   left:auto;
   right:-10px;
   border-width:18px 10px 0 0;
-  border-color:var(--black) transparent transparent;
+  border-color:var(--color-black) transparent transparent;
 }
 @media (prefers-reduced-motion:reduce) {
   html {

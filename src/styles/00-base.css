@@ -1,14 +1,14 @@
 /* Hira, page d'accueil */
 :root {
   color-scheme:light;
-  --g:var(--brand);
-  --k:var(--black);
+  --g:var(--color-brand);
+  --k:var(--color-black);
   --code:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-  --t:var(--sage-91-2);
-  --s:var(--sage-32);
+  --t:var(--color-sage-91-2);
+  --s:var(--color-sage-32);
   --pad:clamp(16px,3vw,48px);
   --gut:clamp(10px,2.6vw,48px);
-  --line:var(--sage-88);
+  --line:var(--color-sage-88);
   --m:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 *,*::before,*::after {
@@ -23,7 +23,7 @@ html {
 }
 body {
   margin:0;
-  background:var(--white);
+  background:var(--color-white);
   color:var(--k);
   font:400 17px/1.5 Inter,system-ui,sans-serif;
   overflow-x:clip;
@@ -68,9 +68,9 @@ button {
   cursor:pointer;
 }
 :focus-visible {
-  outline:3px solid var(--white);
+  outline:3px solid var(--color-white);
   outline-offset:0;
-  box-shadow:0 0 0 6px var(--black);
+  box-shadow:0 0 0 6px var(--color-black);
 }
 .w {
   width:100%;

@@ -11,7 +11,7 @@
   letter-spacing:-.176px;
 }
 .cut p,.more p,.ex li,.pan p {
-  color:var(--ink-a60);
+  color:var(--color-ink-a60);
 }
 .cut p,.cut {
   margin-top:0;

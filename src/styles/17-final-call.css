@@ -3,13 +3,13 @@
   position:relative;
   isolation:isolate;
   overflow:hidden;
-  background:var(--green-91);
+  background:var(--color-green-91);
 }
 #final .lead {
-  color:var(--sage-16-2);
+  color:var(--color-sage-16-2);
 }
 #final .btn.l {
-  border-color:var(--ink-a28);
+  border-color:var(--color-ink-a28);
 }
 .aur {
   position:absolute;

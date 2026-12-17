@@ -5,18 +5,18 @@ header {
   top:16px;
   left:0;
   right:0;
-  color:var(--white);
+  color:var(--color-white);
   pointer-events:none;
   --hb:transparent;
   --hl:transparent;
 }
 header.on {
-  --hb:var(--brand-deep);
-  --hl:var(--white-a28);
+  --hb:var(--color-brand-deep);
+  --hl:var(--color-white-a28);
 }
 header.lt {
-  color:var(--black);
-  --hb:var(--white);
+  color:var(--color-black);
+  --hb:var(--color-white);
   --hl:var(--line);
 }
 .bar {
@@ -67,17 +67,17 @@ nav a:hover {
   border-color:currentColor;
 }
 .cta .o:hover {
-  background:var(--white);
-  color:var(--black);
-  border-color:var(--white);
+  background:var(--color-white);
+  color:var(--color-black);
+  border-color:var(--color-white);
 }
 .lt .cta .o {
-  border-color:var(--sage-74);
+  border-color:var(--color-sage-74);
 }
 .lt .cta .btn:hover {
   background:var(--g);
   border-color:var(--g);
-  color:var(--white);
+  color:var(--color-white);
 }
 #menu {
   display:none;
@@ -113,8 +113,8 @@ nav .x {
     display:flex;
   }
   header:not(.on):not(.lt):has(nav.open) {
-    --hb:var(--brand-deep);
-    --hl:var(--white-a28);
+    --hb:var(--color-brand-deep);
+    --hl:var(--color-white-a28);
   }
 }
 @media(max-width:560px) {
@@ -136,7 +136,7 @@ nav .x {
   isolation:isolate;
   overflow:hidden;
   background:var(--g);
-  color:var(--white);
+  color:var(--color-white);
 }
 #hero>img {
   position:absolute;

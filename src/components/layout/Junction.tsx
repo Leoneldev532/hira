@@ -19,12 +19,12 @@ export interface JunctionHandle {
 }
 
 const LINE_COLORS = [
-  'var(--neutral-91)',
-  'var(--neutral-91)',
-  'var(--brand)',
-  'var(--brand)',
-  'var(--neutral-91)',
-  'var(--neutral-91)',
+  'var(--color-neutral-91)',
+  'var(--color-neutral-91)',
+  'var(--color-brand)',
+  'var(--color-brand)',
+  'var(--color-neutral-91)',
+  'var(--color-neutral-91)',
 ]
 const GLOW_OPACITIES = [0, 1, 0, 0, 1, 0]
 
@@ -80,7 +80,7 @@ export function Junction({ handle }: JunctionProps) {
           lineStops[i].setAttribute('stop-opacity', '1')
           lineStops[i].setAttribute(
             'stop-color',
-            `color-mix(in srgb,var(--brand) ${Math.round(t * 70)}%,var(--neutral-91))`,
+            `color-mix(in srgb,var(--color-brand) ${Math.round(t * 70)}%,var(--color-neutral-91))`,
           )
         })
       },
@@ -109,7 +109,7 @@ export function Junction({ handle }: JunctionProps) {
           </linearGradient>
           <linearGradient id={glowGradient} gradientUnits="userSpaceOnUse" x1={0} x2={1}>
             {GLOW_OPACITIES.map((opacity, i) => (
-              <stop key={i} offset={0} stopColor="var(--mint)" stopOpacity={opacity} />
+              <stop key={i} offset={0} stopColor="var(--color-mint)" stopOpacity={opacity} />
             ))}
           </linearGradient>
         </defs>

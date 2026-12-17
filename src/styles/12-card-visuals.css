@@ -8,7 +8,7 @@
   border:1px solid var(--line);
   border-radius:12px;
   overflow:hidden;
-  background:var(--white);
+  background:var(--color-white);
 }
 .vis {
   display:flex;
@@ -16,7 +16,7 @@
   justify-content:center;
   height:272px;
   padding:24px;
-  background:var(--sage-96-2);
+  background:var(--color-sage-96-2);
 }
 .trio h3,.duo2 h3 {
   font-size:18px;
@@ -32,7 +32,7 @@
   font-size:16px;
   line-height:24px;
   letter-spacing:-.176px;
-  color:var(--ink-a60);
+  color:var(--color-ink-a60);
 }
 .mini {
   width:100%;
@@ -41,8 +41,8 @@
   gap:8px;
   padding:12px;
   border-radius:12px;
-  background:var(--white);
-  box-shadow:0 14px 32px -10px var(--green-11-a20);
+  background:var(--color-white);
+  box-shadow:0 14px 32px -10px var(--color-green-11-a20);
 }
 .mini div {
   display:flex;
@@ -51,7 +51,7 @@
   min-height:46px;
   padding:0 12px;
   border-radius:8px;
-  background:var(--neutral-97);
+  background:var(--color-neutral-97);
   font-size:15px;
 }
 .mini div>:last-child {
@@ -63,13 +63,13 @@
   width:26px;
   height:26px;
   border-radius:50%;
-  background:var(--green-89);
+  background:var(--color-green-89);
   color:var(--g);
   font:500 13px/1 Inter,sans-serif;
 }
 .st0 {
   font-size:14px;
-  color:var(--ink-a60);
+  color:var(--color-ink-a60);
 }
 .st1 {
   font-size:14px;
@@ -85,10 +85,10 @@
   stroke-linejoin:round;
 }
 .mini .off {
-  color:var(--ink-a60);
+  color:var(--color-ink-a60);
 }
 .mini .off svg {
-  stroke:var(--neutral-56);
+  stroke:var(--color-neutral-56);
 }
 .mini code {
   font:400 14px var(--m);

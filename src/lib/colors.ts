@@ -2,7 +2,7 @@
 
 /** Valeur brute d'une variable CSS de la palette, par exemple `token('signal-lit')` → `#5ff0cd`. */
 export const token = (name: string): string =>
-  getComputedStyle(document.documentElement).getPropertyValue(`--${name}`).trim()
+  getComputedStyle(document.documentElement).getPropertyValue(`--color-${name}`).trim()
 
 /** Couleur #rrggbb de la palette, en composantes [r, g, b] (pour dessiner dans un canvas). */
 export const tokenRgb = (name: string): [number, number, number] => {

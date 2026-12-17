@@ -24,15 +24,15 @@
 .btn:hover {
   background:var(--g);
   border-color:var(--g);
-  color:var(--white);
+  color:var(--color-white);
 }
 .btn.l,#final .btn.l {
-  background:var(--white);
+  background:var(--color-white);
   color:var(--k);
   border-color:var(--bl);
 }
 .btn.l:hover,#final .btn.l:hover {
-  background:var(--neutral-95);
+  background:var(--color-neutral-95);
   color:var(--k);
   border-color:var(--k);
 }

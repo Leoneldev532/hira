@@ -1,6 +1,6 @@
 /* Hero : le titre est le message qui sort du téléphone */
 #hero {
-  background:var(--brand);
+  background:var(--color-brand);
 }
 #hero::after {
   display:none;
@@ -38,8 +38,8 @@
   position:relative;
   padding:28px 30px 48px 34px;
   border-radius:0 22px 22px 22px;
-  background:var(--white);
-  color:var(--sage-8);
+  background:var(--color-white);
+  color:var(--color-sage-8);
   transform-origin:0 0;
 }
 .big::before {
@@ -49,7 +49,7 @@
   left:-23px;
   width:26px;
   height:37px;
-  background:var(--white);
+  background:var(--color-white);
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 13'%3E%3Cpath d='M9 0H2.7C.8 0 .2 1.3 1.3 2.8L7 10.3C7.6 11.1 8 12 8 13H9Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 13'%3E%3Cpath d='M9 0H2.7C.8 0 .2 1.3 1.3 2.8L7 10.3C7.6 11.1 8 12 8 13H9Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
 }
@@ -72,7 +72,7 @@
   bottom:18px;
   font-size:18px;
   line-height:22px;
-  color:var(--sage-8-a60);
+  color:var(--color-sage-8-a60);
 }
 .big .dots {
   left:34px;
@@ -92,43 +92,43 @@
   margin-top:24px;
 }
 #hero .what {
-  color:var(--white-a82);
+  color:var(--color-white-a82);
   max-width:none;
 }
 #hero .btn {
-  background:var(--white);
-  color:var(--ink);
-  border-color:var(--white);
+  background:var(--color-white);
+  color:var(--color-ink);
+  border-color:var(--color-white);
 }
 #hero .btn:hover {
-  background:var(--mint-light);
-  border-color:var(--mint-light);
-  color:var(--green-10);
+  background:var(--color-mint-light);
+  border-color:var(--color-mint-light);
+  color:var(--color-green-10);
 }
 #hero .btn.l {
   background:none;
-  color:var(--white);
-  border-color:var(--white-a45);
+  color:var(--color-white);
+  border-color:var(--color-white-a45);
 }
 #hero .btn.l:hover {
-  background:var(--brand-deep);
-  color:var(--white);
-  border-color:var(--white);
+  background:var(--color-brand-deep);
+  color:var(--color-white);
+  border-color:var(--color-white);
 }
 #hero .btn:focus-visible {
-  outline:2px solid var(--mint-light);
+  outline:2px solid var(--color-mint-light);
   outline-offset:3px;
   box-shadow:none;
 }
 header.on,header:not(.on):not(.lt):has(nav.open) {
-  --hb:var(--brand)!important;
+  --hb:var(--color-brand)!important;
 }
 header:not(.lt) .cta .btn:not(.o) {
-  background:var(--white);
-  border-color:var(--white);
-  color:var(--ink);
+  background:var(--color-white);
+  border-color:var(--color-white);
+  color:var(--color-ink);
 }
 header:not(.lt) .cta .btn:not(.o):hover {
-  background:var(--mint-light);
-  border-color:var(--mint-light);
+  background:var(--color-mint-light);
+  border-color:var(--color-mint-light);
 }

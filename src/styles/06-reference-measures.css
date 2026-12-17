@@ -1,13 +1,13 @@
 /* Mesures relevées sur composio.dev (1900 px et 375 px) */
 :root {
-  --k:var(--ink);
+  --k:var(--color-ink);
   --pad:40px;
   --gut:0px;
   --r:0px;
-  --line:var(--ink-a10);
-  --bl:var(--ink-a20);
-  --mu:var(--ink-a65);
-  --s:var(--ink-a65);
+  --line:var(--color-ink-a10);
+  --bl:var(--color-ink-a20);
+  --mu:var(--color-ink-a65);
+  --s:var(--color-ink-a65);
   --m:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 body {
@@ -49,5 +49,5 @@ h2 span {
   color:var(--mu);
 }
 .what,.x0 {
-  color:var(--white);
+  color:var(--color-white);
 }

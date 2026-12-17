@@ -9,7 +9,7 @@
   transition:color .3s;
 }
 #faql summary::after,#faql [open] summary::after {
-  background:linear-gradient(var(--ink),var(--ink)) 50%/15px 1.4px no-repeat;
+  background:linear-gradient(var(--color-ink),var(--color-ink)) 50%/15px 1.4px no-repeat;
   width:15px;
   height:15px;
 }
@@ -24,7 +24,7 @@
   width:1.4px;
   height:15px;
   margin-top:-7.5px;
-  background:var(--ink);
+  background:var(--color-ink);
   transition:transform .6s cubic-bezier(.3,.5,.1,1);
 }
 #faql details:first-child summary::before {
@@ -46,14 +46,14 @@
   margin-top:20px;
   font-size:14px;
   line-height:20px;
-  color:var(--white-a82);
+  color:var(--color-white-a82);
 }
 .ofc svg {
   flex:none;
   width:16px;
   height:16px;
   fill:none;
-  stroke:var(--mint-light);
+  stroke:var(--color-mint-light);
   stroke-width:1.8;
   stroke-linecap:round;
   stroke-linejoin:round;
@@ -69,7 +69,7 @@
   text-align:center;
   font-size:16px;
   line-height:24px;
-  color:var(--ink-a65);
+  color:var(--color-ink-a65);
 }
 .eqp a {
   display:inline-block;
@@ -102,14 +102,14 @@
   margin-top:20px;
 }
 lu-m {
-  --lu:var(--mint-lit);
+  --lu:var(--color-mint-lit);
   background:linear-gradient(102deg,currentColor calc(var(--p,-9999px) - var(--s,1px)),var(--lu) calc(var(--p,-9999px) - var(--s,1px)*.55),transparent var(--p,-9999px));
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
 lu-m.nuit {
-  --lu:var(--green-75);
+  --lu:var(--color-green-75);
 }
 .px b {
   display:inline-block;
