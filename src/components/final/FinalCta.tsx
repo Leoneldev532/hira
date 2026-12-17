@@ -37,7 +37,12 @@ export function FinalCta() {
         <h2 className={cx(h2Class, 'mx-auto max-w-[20ch]')}>
           Prévenez votre premier client <span className="text-brand">aujourd'hui</span>
         </h2>
-        <p className={cx(leadClass.replace('text-ink-a65', 'text-sage-16-2'), 'mx-auto')}>
+        <p
+          className={cx(
+            leadClass.replace('text-ink-a65', 'text-sage-16-2').replace(' max-[767px]:mt-4', ''),
+            'mx-auto',
+          )}
+        >
           Créez votre compte et envoyez-vous une confirmation de test. L'essai dure 14 jours, sans carte.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">

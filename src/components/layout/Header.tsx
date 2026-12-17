@@ -28,7 +28,7 @@ export function Header() {
       ref={header}
       className={
         'pointer-events-none fixed inset-x-0 top-4 z-20 text-white [--hb:transparent] [--hl:transparent] ' +
-        'max-[560px]:top-2.5 [&.on]:[--hb:var(--color-brand)] [&.on]:[--hl:var(--color-white-a28)] ' +
+        '[&.on]:[--hb:var(--color-brand)] [&.on]:[--hl:var(--color-white-a28)] ' +
         '[&.lt]:text-black [&.lt]:[--hb:var(--color-white)] [&.lt]:[--hl:var(--color-ink-a10)] ' +
         'max-[1040px]:[&:not(.on):not(.lt):has(nav.open)]:[--hb:var(--color-brand)] ' +
         'max-[1040px]:[&:not(.on):not(.lt):has(nav.open)]:[--hl:var(--color-white-a28)]'

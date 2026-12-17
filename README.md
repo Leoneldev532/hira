@@ -29,12 +29,28 @@ src/
     pricing/     Pricing : forfaits, devises, tableau comparatif
     faq/         Faq
     final/       FinalCta
-    ui/          Accordion, SectionHead, icônes, logo
+    ui/          Accordion, Button, Bubble, SectionHead, icônes, logo
   hooks/         useHeroSignal, useTextReveal, useHeaderTint, useOnceVisible
   data/          textes et chiffres : liens, forfaits, requête d'exemple, conversations
-  lib/           utilitaires de mouvement
-  styles/        feuille de style d'origine, découpée en 25 fichiers dans l'ordre d'origine
+  lib/           utilitaires de mouvement, couleurs, assemblage de classes
+  styles/        tokens.css (palette et polices dans @theme), base.css (réinitialisation et quelques
+                 images en data-URI), index.css (point d'entrée Tailwind)
 ```
+
+## Styles
+
+Tout le style passe par des classes utilitaires **Tailwind CSS v4** écrites dans les composants.
+Il n'y a pas de feuille de style par composant.
+
+- **Couleurs et polices** : définies une seule fois dans `src/styles/tokens.css` (`@theme`), puis
+  utilisées par leur nom (`bg-brand`, `text-ink-a65`, `border-sage-90`…). Le canvas du héros les lit
+  aussi, via `src/lib/colors.ts`.
+- **Réinitialisation** : `src/styles/base.css` remplace le « preflight » de Tailwind (volontairement
+  non importé) pour rester au pixel près de l'original.
+- **CSS restant** : seulement ce que les classes ne savent pas écrire (images en data-URI comme la queue
+  des bulles ou le fond des conversations, images d'arrière-plan) et les images clés des animations
+  (`buzz`, `dt`, `aur`), déclarées dans `@theme`.
+- **Boutons et bulles** : `ui/Button.tsx` (variantes) et `ui/Bubble.tsx` (socle des bulles de message).
 
 ## Mouvement
 

@@ -1,6 +1,0 @@
-.fr .band,.fr #how,.fr #faq{padding-block:64px;}
-.fr>.end{height:48px;}
-@media (max-width:767px){
-.fr .band,.fr #how,.fr #faq{padding-block:48px;}
-.fr>.end{height:32px;}
-}

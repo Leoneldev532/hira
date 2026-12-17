@@ -63,7 +63,9 @@ export function Developers() {
           <h2 className={h2Class}>
             Une seule requête <span className="text-brand">suffit</span>
           </h2>
-          <p className={leadClass}>Changez le prénom, lancez la simulation et regardez le message arriver.</p>
+          <p className={leadClass.replace(' max-[767px]:mt-4', '')}>
+            Changez le prénom, lancez la simulation et regardez le message arriver.
+          </p>
           <div className="mt-8 grid gap-2">
             <label className={field}>
               <UserIcon />
