@@ -1,7 +1,7 @@
 import { forwardRef } from 'react'
 import { HiraAvatar } from '../ui/HiraMark'
 import { StatusBar } from '../ui/icons'
-import { bubbleShell } from '../ui/Bubble'
+import { bubbleBrand, bubbleShell } from '../ui/Bubble'
 import { cx } from '../../lib/cx'
 import { STEP_LABELS, type DeliveryState } from './useDeliverySimulation'
 
@@ -171,6 +171,7 @@ export const DeliveryStage = forwardRef<HTMLDivElement, DeliveryStageProps>(func
                 <div
                   className={cx(
                     bubbleShell,
+                    bubbleBrand,
                     'mr-1 ml-[13px] self-stretch rounded-[0_12px_12px_12px] px-[1em] pt-[.8em] pb-[1.7em] text-[max(16px,1.35em)] leading-[1.4]',
                     'before:-left-[13px] before:h-5 before:w-3.5',
                   )}

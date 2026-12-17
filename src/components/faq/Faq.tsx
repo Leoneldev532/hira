@@ -63,7 +63,7 @@ export function Faq() {
               'relative items-center justify-between gap-5 pb-6 text-[18px] leading-[27px] tracking-[-.198px] transition-colors duration-300 hover:text-brand',
               i === 0 ? 'pt-2.5' : 'pt-6',
               // Le « + » : barre horizontale fixe (::after), barre verticale qui pivote à l'ouverture (::before).
-              "after:h-[15px] after:w-[15px] after:flex-none after:bg-[linear-gradient(var(--color-ink),var(--color-ink))_50%/15px_1.4px_no-repeat] after:content-['']",
+              "after:h-[15px] after:w-[15px] after:flex-none after:[background:linear-gradient(var(--color-ink),var(--color-ink))_50%/15px_1.4px_no-repeat,linear-gradient(var(--color-ink),var(--color-ink))_50%/1.4px_15px_no-repeat] group-[.ouv]/acc:after:[background:linear-gradient(var(--color-ink),var(--color-ink))_50%/15px_1.4px_no-repeat] after:content-['']",
               "before:absolute before:right-[6.8px] before:top-1/2 before:h-[15px] before:w-[1.4px] before:bg-ink before:transition-transform before:duration-[600ms] before:ease-[cubic-bezier(.3,.5,.1,1)] before:content-[''] group-[.ouv]/acc:before:rotate-90",
               i === 0 ? 'before:-mt-[14.5px]' : 'before:-mt-[7.5px]',
             )}

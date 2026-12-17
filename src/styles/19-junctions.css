@@ -1,29 +1,15 @@
-/* Jonctions : la ligne prend la queue d'une bulle, chaque section parle à la suivante */
-.fr>section {
-  position:relative;
-}
-.fr>section~section:not(#final) {
-  border-top-color:transparent;
-}
-.lnk {
-  position:absolute;
+.fr>section{position:relative;}
+.lnk{position:absolute;
   z-index:2;
   top:-1px;
   left:0;
   right:0;
   height:30px;
-  pointer-events:none;
-}
-.lnk svg {
-  display:block;
-  overflow:visible;
-}
-.lnk path {
-  fill:none;
+  pointer-events:none;}
+.lnk svg{display:block;
+  overflow:visible;}
+.lnk path{fill:none;
   stroke-linecap:round;
-  stroke-linejoin:round;
-}
-.lnk .g {
-  stroke-width:1.6;
-  opacity:0;
-}
+  stroke-linejoin:round;}
+.lnk .g{stroke-width:1.6;
+  opacity:0;}

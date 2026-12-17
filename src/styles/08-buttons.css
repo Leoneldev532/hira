@@ -1,48 +1,31 @@
-/* Boutons */
-.btn,.txt,nav a,#menu,.snd,.cp {
-  font:400 14px/20px var(--m);
+.btn,.txt,nav a,#menu{font:400 14px/20px var(--m);
   letter-spacing:-.154px;
-  text-transform:uppercase;
-}
-.btn,#final .btn {
-  min-height:45.6px;
+  text-transform:uppercase;}
+.btn{min-height:45.6px;
   padding:12px 20px;
   gap:8px;
   border-radius:0;
   border-color:var(--k);
-  background:var(--k);
-}
-.btn svg {
-  width:16px;
+  background:var(--k);}
+.btn svg{width:16px;
   height:16px;
   flex:none;
   fill:none;
   stroke:currentColor;
   stroke-width:1.6;
-  stroke-linecap:square;
-}
-.btn:hover {
-  background:var(--g);
+  stroke-linecap:square;}
+.btn:hover{background:var(--g);
   border-color:var(--g);
-  color:var(--color-white);
-}
-.btn.l,#final .btn.l {
-  background:var(--color-white);
+  color:var(--color-white);}
+.btn.l{background:var(--color-white);
   color:var(--k);
-  border-color:var(--bl);
-}
-.btn.l:hover,#final .btn.l:hover {
-  background:var(--color-neutral-95);
+  border-color:var(--bl);}
+.btn.l:hover{background:var(--color-neutral-95);
   color:var(--k);
-  border-color:var(--k);
-}
-#hero .btn {
-  padding:12px 24px;
-}
-.btn.sm {
-  min-height:33.6px;
+  border-color:var(--k);}
+#hero .btn{padding:12px 24px;}
+.btn.sm{min-height:33.6px;
   padding:8px 16px;
   font-size:12px;
   line-height:16px;
-  letter-spacing:-.132px;
-}
+  letter-spacing:-.132px;}

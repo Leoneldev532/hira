@@ -4,9 +4,10 @@
  * la taille de la queue ; le sens « me » inverse la queue à droite.
  */
 export const bubbleShell =
-  'relative isolate bg-(--bc) [--bc:var(--color-brand)] text-white wrap-anywhere ' +
+  'relative isolate bg-(--bc) wrap-anywhere ' +
   "before:absolute before:top-0 before:-z-1 before:bg-(--bc) before:content-[''] " +
   'before:[-webkit-mask:var(--tail)_0_0/100%_100%_no-repeat] before:[mask:var(--tail)_0_0/100%_100%_no-repeat]'
 
-/** Variante de couleur pour les bulles envoyées par « moi » (fond encre). */
-export const bubbleMine = '[--bc:var(--color-ink)]'
+/** Couleurs de fond (variable `--bc`) : vert Hira, encre, ou une teinte précise. */
+export const bubbleBrand = '[--bc:var(--color-brand)] text-white'
+export const bubbleInk = '[--bc:var(--color-ink)] text-white'

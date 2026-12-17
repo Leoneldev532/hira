@@ -1,6 +1,9 @@
 import { useEffect, useRef, type RefObject } from 'react'
 import { prefersReducedMotion, wait } from '../../lib/motion'
 
+const DOT = 'size-[7px] rounded-full bg-current opacity-[.45] animate-dot'
+const DOT_DELAYS = ['', '[animation-delay:.14s]', '[animation-delay:.28s]']
+
 /**
  * Les bulles d'une conversation apparaissent l'une après l'autre : trois points,
  * la bulle s'ouvre, puis le texte se dévoile mot à mot. Se lance quand la conversation
@@ -14,7 +17,7 @@ export function useBubbleSequence(crop: RefObject<HTMLElement | null>) {
     if (!element || prefersReducedMotion()) return
     alive.current = true
     const article = element.closest('article')
-    const bubbles = [...element.querySelectorAll<HTMLElement>('.b')]
+    const bubbles = [...element.querySelectorAll<HTMLElement>('[data-bubble]')]
     let busy = false
 
     const hide = () => bubbles.forEach((b) => (b.style.visibility = 'hidden'))
@@ -23,7 +26,7 @@ export function useBubbleSequence(crop: RefObject<HTMLElement | null>) {
     const show = async (b: HTMLElement) => {
       const text = b.firstElementChild as HTMLElement
       const time = b.lastElementChild as HTMLElement
-      const words = [...text.querySelectorAll<HTMLElement>('.w2')]
+      const words = [...text.querySelectorAll<HTMLElement>('[data-word]')]
       const width = b.offsetWidth
       const height = b.offsetHeight
       const row = b.parentElement!
@@ -32,8 +35,8 @@ export function useBubbleSequence(crop: RefObject<HTMLElement | null>) {
       time.style.opacity = '0'
       words.forEach((w) => (w.style.opacity = '0'))
       const dots = document.createElement('span')
-      dots.className = 'dots'
-      dots.innerHTML = '<s></s><s></s><s></s>'
+      dots.className = 'absolute bottom-3.5 left-3.5 flex gap-[5px]'
+      dots.innerHTML = DOT_DELAYS.map((delay) => `<s class="${DOT} ${delay}"></s>`).join('')
       b.append(dots)
       b.style.cssText = 'width:58px;height:35px;visibility:visible'
 

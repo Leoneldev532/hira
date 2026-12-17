@@ -1,8 +1,28 @@
 import { useRef, useState } from 'react'
+import { cx } from '../../lib/cx'
 import { Section } from '../layout/Section'
 import { SectionHead } from '../ui/SectionHead'
 import { prefersReducedMotion, play } from '../../lib/motion'
 import { useOnceVisible } from '../../hooks/useOnceVisible'
+
+const icon =
+  '[&_svg]:size-[18px] [&_svg]:fill-none [&_svg]:stroke-[1.8] [&_svg]:[stroke-linecap:round] [&_svg]:[stroke-linejoin:round]'
+
+/** Ligne d'une carte d'aperçu ; `off` : ligne grisée (échec, refus). */
+const rowClass = (off = false) =>
+  cx(
+    'flex min-h-[46px] items-center gap-2.5 rounded-lg bg-neutral-97 px-3 text-[15px] [&>:last-child]:ml-auto',
+    icon,
+    off ? 'text-ink-a60 [&_svg]:stroke-neutral-56' : '[&_svg]:stroke-brand',
+  )
+
+const pending = 'text-[14px] text-ink-a60'
+const done = 'text-[14px] text-brand'
+
+const card = 'overflow-hidden rounded-xl border border-ink-a10 bg-white'
+const visual = 'flex h-[272px] items-center justify-center bg-sage-96-2 p-6'
+const mini =
+  'grid w-full max-w-[292px] gap-2 rounded-xl bg-white p-3 shadow-[0_14px_32px_-10px_var(--color-green-11-a20)]'
 
 const STATUSES = ['Envoyé', 'Distribué', 'Lu']
 
@@ -31,10 +51,12 @@ function SendRow({ initial, name, final, row }: (typeof SENDS)[number] & { row: 
   })
 
   return (
-    <div>
-      <i>{initial}</i>
+    <div className={rowClass()}>
+      <i className="grid size-[26px] place-items-center rounded-full not-italic bg-green-89 font-sans text-[13px] leading-none font-medium text-brand">
+        {initial}
+      </i>
       {name}
-      <span ref={status} className={index ? 'st1' : 'st0'}>
+      <span ref={status} className={index ? done : pending}>
         {STATUSES[index]}
       </span>
     </div>
@@ -61,67 +83,73 @@ export function Tracking() {
         accent="sur chaque message"
         lead="Vous savez ce qui est parti, ce qui est arrivé et qui peut envoyer."
       />
-      <ul className="trio">
-        <li>
-          <div className="vis" aria-hidden="true">
-            <div className="mini">
+      <ul className="grid grid-cols-3 gap-6 max-[940px]:grid-cols-1">
+        <li className={card}>
+          <div className={visual} aria-hidden="true">
+            <div className={mini}>
               {SENDS.map((send, row) => (
                 <SendRow key={send.name} {...send} row={row} />
               ))}
             </div>
           </div>
-          <div className="tx">
-            <h3>Suivez chaque envoi</h3>
-            <p>Voyez si votre client a reçu et lu sa confirmation.</p>
+          <div className="px-6 pt-6 pb-7">
+            <h3 className="text-[18px] leading-[27px] font-normal tracking-[-.198px]">Suivez chaque envoi</h3>
+            <p className="mt-2 text-[16px] leading-6 tracking-[-.176px] text-ink-a60">
+              Voyez si votre client a reçu et lu sa confirmation.
+            </p>
           </div>
         </li>
-        <li>
-          <div className="vis" aria-hidden="true">
-            <div className="mini">
-              <div className="off">
+        <li className={card}>
+          <div className={visual} aria-hidden="true">
+            <div className={mini}>
+              <div className={rowClass(true)}>
                 <Cross />
-                Votre serveur<span className="st0">En panne</span>
+                Votre serveur<span className={pending}>En panne</span>
               </div>
-              <div className="off">
+              <div className={rowClass(true)}>
                 <svg viewBox="0 0 18 18">
                   <path d="M14.5 9A5.5 5.5 0 1 1 12.7 5M13 2V5.300H9.7" />
                 </svg>
-                Nouvel essai<span className="st0">10 s</span>
+                Nouvel essai<span className={pending}>10 s</span>
               </div>
-              <div>
+              <div className={rowClass()}>
                 <Tick />
-                Votre serveur<span className="st1">Prévenu</span>
+                Votre serveur<span className={done}>Prévenu</span>
               </div>
             </div>
           </div>
-          <div className="tx">
-            <h3>Ne perdez rien</h3>
-            <p>Si votre serveur tombe en panne, Hira réessaie jusqu'à quatre fois.</p>
+          <div className="px-6 pt-6 pb-7">
+            <h3 className="text-[18px] leading-[27px] font-normal tracking-[-.198px]">Ne perdez rien</h3>
+            <p className="mt-2 text-[16px] leading-6 tracking-[-.176px] text-ink-a60">
+              Si votre serveur tombe en panne, Hira réessaie jusqu'à quatre fois.
+            </p>
           </div>
         </li>
-        <li>
-          <div className="vis" aria-hidden="true">
-            <div className="mini">
-              <div>
+        <li className={card}>
+          <div className={visual} aria-hidden="true">
+            <div className={mini}>
+              <div className={rowClass()}>
                 <svg viewBox="0 0 18 18">
                   <circle cx="6" cy="12" r="3.5" />
                   <path d="M8.6 9.4 15 3M12.5 5.5 14.5 7.5" />
                 </svg>
-                <code>pk_live_••••</code>
+                <code className="font-mono text-[14px] font-normal">pk_live_••••</code>
               </div>
-              <div>
+              <div className={rowClass()}>
                 Boutique Akwa
                 <Tick />
               </div>
-              <div className="off">
+              <div className={rowClass(true)}>
                 Boutique Bonapriso
                 <Cross />
               </div>
             </div>
           </div>
-          <div className="tx">
-            <h3>Limitez les accès</h3>
-            <p>Une clé API peut être réservée à une seule de vos entreprises.</p>
+          <div className="px-6 pt-6 pb-7">
+            <h3 className="text-[18px] leading-[27px] font-normal tracking-[-.198px]">Limitez les accès</h3>
+            <p className="mt-2 text-[16px] leading-6 tracking-[-.176px] text-ink-a60">
+              Une clé API peut être réservée à une seule de vos entreprises.
+            </p>
           </div>
         </li>
       </ul>
