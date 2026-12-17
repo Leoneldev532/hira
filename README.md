@@ -28,6 +28,7 @@ src/
     team/        Team : boîte de réception du portail
     pricing/     Pricing : forfaits, devises, tableau comparatif
     faq/         Faq
+    auth/        SignUp (inscription), SignIn (connexion), AuthLayout, Field, Notice
     final/       FinalCta
     ui/          Accordion, Button, Bubble, SectionHead, icônes, logo
   hooks/         useHeroSignal, useTextReveal, useHeaderTint, useOnceVisible
@@ -36,6 +37,15 @@ src/
   styles/        tokens.css (palette et polices dans @theme), base.css (réinitialisation et quelques
                  images en data-URI), index.css (point d'entrée Tailwind)
 ```
+
+## Pages d'inscription et de connexion
+
+Adresses : `#/inscription` et `#/connexion` (routage par `#`, voir `src/lib/useRoute.ts`). Les boutons
+de l'accueil y mènent. Les champs reprennent ceux du portail ; la validation se fait dans le navigateur.
+
+Les formulaires **n'envoient rien** pour l'instant : branchez l'inscription et la connexion à votre
+service dans `src/lib/auth.ts` (`submitSignUp`, `submitSignIn`). Les adresses du portail en ligne sont
+dans `src/data/links.ts` (`portalRegister`, `portalLogin`).
 
 ## Styles
 

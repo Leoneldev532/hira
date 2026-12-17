@@ -10,8 +10,14 @@ import { Pricing } from './components/pricing/Pricing'
 import { Faq } from './components/faq/Faq'
 import { FinalCta } from './components/final/FinalCta'
 import { HiraSymbol } from './components/ui/HiraMark'
+import { SignIn } from './components/auth/SignIn'
+import { SignUp } from './components/auth/SignUp'
+import { useRoute } from './lib/useRoute'
 
 export default function App() {
+  const route = useRoute()
+  if (route === 'register') return <SignUp />
+  if (route === 'login') return <SignIn />
   return (
     <>
       <a

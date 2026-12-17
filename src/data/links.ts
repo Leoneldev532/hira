@@ -2,8 +2,12 @@ const SITE = 'https://hira.localtechstudio.com'
 
 export const links = {
   site: SITE,
-  register: `${SITE}/register`,
-  login: `${SITE}/portal/login`,
+  /** Pages d'inscription et de connexion de ce projet (routage par #). */
+  register: '#/inscription',
+  login: '#/connexion',
+  /** Pages du portail en ligne. */
+  portalRegister: `${SITE}/register`,
+  portalLogin: `${SITE}/portal/login`,
   docs: `${SITE}/docs`,
   docsEn: `${SITE}/en/docs`,
   quickstart: `${SITE}/docs/quickstart`,
