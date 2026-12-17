@@ -1,9 +1,16 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { cx } from '../../lib/cx'
 import { prefersReducedMotion } from '../../lib/motion'
 
 interface AccordionProps {
   summary: ReactNode
   defaultOpen?: boolean
+  /** Classes de la balise <details>. Elle porte le groupe `acc` : `group-[.ouv]/acc:` = ouvert. */
+  className?: string
+  /** Classes de la ligne cliquable. */
+  summaryClassName?: string
+  /** Le texte de la ligne cliquable fait partie de la révélation mot à mot. */
+  revealSummary?: boolean
   children: ReactNode
 }
 
@@ -11,7 +18,14 @@ interface AccordionProps {
  * Accordéon natif (<details>) dont la hauteur glisse à l'ouverture et à la fermeture.
  * Le mouvement peut être inversé en route : on repart de la hauteur et de l'opacité courantes.
  */
-export function Accordion({ summary, defaultOpen = false, children }: AccordionProps) {
+export function Accordion({
+  summary,
+  defaultOpen = false,
+  className,
+  summaryClassName,
+  revealSummary = false,
+  children,
+}: AccordionProps) {
   const details = useRef<HTMLDetailsElement>(null)
   const clip = useRef<HTMLDivElement>(null)
   const content = useRef<HTMLDivElement>(null)
@@ -78,8 +92,10 @@ export function Accordion({ summary, defaultOpen = false, children }: AccordionP
   }, [])
 
   return (
-    <details ref={details} open={defaultOpen} className={expanded ? 'ouv' : undefined}>
+    <details ref={details} open={defaultOpen} className={cx('group/acc', expanded && 'ouv', className)}>
       <summary
+        className={summaryClassName}
+        data-reveal={revealSummary || undefined}
         onClick={(e) => {
           e.preventDefault()
           set(!target.current)
@@ -87,8 +103,10 @@ export function Accordion({ summary, defaultOpen = false, children }: AccordionP
       >
         {summary}
       </summary>
-      <div className="acb" ref={clip}>
-        <div ref={content}>{children}</div>
+      <div className="overflow-hidden" ref={clip}>
+        <div className="flow-root" ref={content}>
+          {children}
+        </div>
       </div>
     </details>
   )

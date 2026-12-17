@@ -59,6 +59,7 @@ export function Pricing() {
   return (
     <Section id="tarifs" junction>
       <SectionHead
+        spacing="mb-8"
         title="Un abonnement,"
         accent="selon votre volume"
         lead="14 jours d'essai au niveau Pro, avec 5 000 messages et sans carte."

@@ -1,4 +1,5 @@
 import { useRef } from 'react'
+import { cx } from '../../lib/cx'
 
 interface TabsProps {
   labels: string[]
@@ -24,7 +25,14 @@ export function Tabs({ labels, selected, onSelect, controls, label }: TabsProps)
   }
 
   return (
-    <div className="ch" role="tablist" aria-label={label} id="ctabs" ref={list} onKeyDown={onKeyDown}>
+    <div
+      className="flex border-b border-sage-90 bg-neutral-97"
+      role="tablist"
+      aria-label={label}
+      id="ctabs"
+      ref={list}
+      onKeyDown={onKeyDown}
+    >
       {labels.map((text, i) => (
         <button
           key={text}
@@ -34,6 +42,13 @@ export function Tabs({ labels, selected, onSelect, controls, label }: TabsProps)
           aria-selected={i === selected}
           tabIndex={i === selected ? 0 : -1}
           onClick={() => onSelect(i)}
+          className={cx(
+            'min-h-[37px] cursor-pointer border-0 px-3 py-2 font-sans text-[16px] leading-[21px] font-normal tracking-normal normal-case',
+            'focus-visible:shadow-none focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-brand',
+            i === selected
+              ? 'bg-white text-black shadow-[inset_0_-2px_var(--color-brand)]'
+              : 'bg-transparent text-neutral-42',
+          )}
         >
           {text}
         </button>

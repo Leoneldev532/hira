@@ -3,6 +3,8 @@
    Nom = famille + luminosité (sage-91 = gris teinté de vert, très clair). */
 @theme static {
   --color-*: initial;
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace;
   /* Marque et couleurs nommées */
   --color-black: #000000;
   --color-brand: #005e4d;
@@ -119,4 +121,45 @@
   /* Signal lumineux du héros (lu par le canvas) */
   --color-signal-lit: #5ff0cd;
   --color-signal-dim: #bef0e1;
+
+  /* Mouvements de fond */
+  --animate-aur: aur 22s ease-in-out infinite alternate;
+  @keyframes aur {
+    from {
+      transform: translate(-2.5%, 0);
+    }
+    50% {
+      transform: translate(1%, -1.5%) scale(1.05);
+    }
+    to {
+      transform: translate(3%, 0.5%) scale(1.03);
+    }
+  }
+
+  --animate-buzz: buzz 0.34s linear;
+  @keyframes buzz {
+    20% {
+      transform: translateX(-2px);
+    }
+    40% {
+      transform: translateX(2px);
+    }
+    60% {
+      transform: translateX(-2px);
+    }
+    80% {
+      transform: translateX(1px);
+    }
+  }
+  --animate-dot: dt 1s infinite ease-in-out;
+  @keyframes dt {
+    30% {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+    60% {
+      opacity: 0.45;
+      transform: none;
+    }
+  }
 }

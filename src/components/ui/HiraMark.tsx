@@ -18,9 +18,20 @@ export function HiraSymbol() {
 }
 
 /** Logo Hira rond, utilisé comme avatar dans les téléphones. */
-export function HiraAvatar({ decorative = false }: { decorative?: boolean }) {
+export function HiraAvatar({
+  decorative = false,
+  className = 'size-[3.2em]',
+}: {
+  decorative?: boolean
+  /** Taille (3,2 em par défaut). */
+  className?: string
+}) {
   return (
-    <svg className="av" viewBox="0 0 113 113" aria-hidden={decorative ? 'true' : undefined}>
+    <svg
+      className={`block [--a:var(--color-white)] [--d:var(--color-brand)] ${className}`}
+      viewBox="0 0 113 113"
+      aria-hidden={decorative ? 'true' : undefined}
+    >
       <g transform="translate(0 93)">
         <use href="#hm" />
       </g>

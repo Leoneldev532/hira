@@ -89,7 +89,7 @@ export function useHeroSignal({ hero, hand, headline, canvas }: HeroRefs): void 
         handBox.top - box.top + hnd.offsetHeight * 0.35,
       ]
       // Les points s'éteignent autour du texte, des boutons et de la mention Meta.
-      const avoid = [...heroEl.querySelectorAll('.what,.btn,.ofc')].map((n) => {
+      const avoid = [...heroEl.querySelectorAll('[data-avoid]')].map((n) => {
         const b = n.getBoundingClientRect()
         return [b.left - box.left, b.top - box.top, b.right - box.left, b.bottom - box.top]
       })

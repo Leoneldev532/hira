@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { snippets, type RequestValues } from '../../data/request'
+import { Button } from '../ui/Button'
 import { Tabs } from './Tabs'
 
 const HIGHLIGHTED = /^\s*"(customer_name|order_reference)"/
@@ -14,7 +15,7 @@ interface CodeBoxProps {
 export function CodeBox({ values, language, onLanguageChange }: CodeBoxProps) {
   const lines = snippets[language].code(values).split('\n')
   return (
-    <div className="box">
+    <div className="mt-4 overflow-hidden rounded-lg border border-sage-90">
       <Tabs
         labels={snippets.map((s) => s.label)}
         selected={language}
@@ -22,7 +23,12 @@ export function CodeBox({ values, language, onLanguageChange }: CodeBoxProps) {
         controls="code"
         label="Langage"
       />
-      <pre id="code" role="tabpanel" tabIndex={0}>
+      <pre
+        id="code"
+        role="tabpanel"
+        tabIndex={0}
+        className="m-0 min-h-[268px] overflow-x-auto px-[18px] pt-[18px] pb-5 font-mono text-[13px] leading-[1.75] text-sage-16 focus-visible:shadow-none focus-visible:outline-2 focus-visible:-outline-offset-3 focus-visible:outline-brand"
+      >
         {lines.map((line, i) => {
           const indent = line.match(/^\s*/)![0]
           return (
@@ -31,7 +37,9 @@ export function CodeBox({ values, language, onLanguageChange }: CodeBoxProps) {
               {HIGHLIGHTED.test(line) ? (
                 <>
                   {indent}
-                  <mark>{line.slice(indent.length)}</mark>
+                  <mark className="-ml-1 rounded-[3px] bg-brand-tint px-1 py-0.5 text-brand">
+                    {line.slice(indent.length)}
+                  </mark>
                 </>
               ) : (
                 line
@@ -63,8 +71,8 @@ export function CopyButton() {
   }
 
   return (
-    <button className="cp" id="copy" type="button" onClick={copy}>
+    <Button variant="copy" id="copy" type="button" onClick={copy}>
       {label}
-    </button>
+    </Button>
   )
 }

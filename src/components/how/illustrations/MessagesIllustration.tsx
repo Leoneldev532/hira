@@ -15,7 +15,13 @@ export function MessagesIllustration(props: SVGProps<SVGSVGElement>) {
           <rect width={480} height={520} rx={12} />
         </clipPath>
         <filter id="s2" x="-20%" y="-30%" width="140%" height="180%">
-          <feDropShadow dx={0} dy={8} stdDeviation={11} floodColor="var(--color-green-11)" floodOpacity={0.16} />
+          <feDropShadow
+            dx={0}
+            dy={8}
+            stdDeviation={11}
+            floodColor="var(--color-green-11)"
+            floodOpacity={0.16}
+          />
         </filter>
       </defs>
       <g clipPath="url(#c2)">
@@ -82,11 +88,14 @@ export function MessagesIllustration(props: SVGProps<SVGSVGElement>) {
         {'Paiement reçu'}
       </text>
       <circle cx={372} cy={304} r={8} fill="none" stroke="var(--color-sage-75)" strokeWidth={1.5} />
-      <path d="M86 342H386a8 8 0 0 1 8 8V388a8 8 0 0 1-8 8H104a8 8 0 0 1-8-8V358Z" fill="var(--color-brand-tint)" />
+      <path
+        d="M86 342H386a8 8 0 0 1 8 8V388a8 8 0 0 1-8 8H104a8 8 0 0 1-8-8V358Z"
+        fill="var(--color-brand-tint)"
+      />
       <text x={110} y={374} fontSize={15} fontWeight={400} fill="var(--color-green-13)">
         {'Votre commande #3012 est confirmée.'}
       </text>
-      <g className="mv">
+      <g className="transition-transform duration-350 ease-[cubic-bezier(.2,.8,.3,1)] group-hover:-translate-y-1.5">
         <rect x={94} y={416} width={292} height={72} rx={10} fill="var(--color-white)" filter="url(#s2)" />
         <circle cx={126} cy={452} r={16} fill="var(--color-brand-tint)" />
         <path

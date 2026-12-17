@@ -15,7 +15,13 @@ export function AccountIllustration(props: SVGProps<SVGSVGElement>) {
           <rect width={480} height={520} rx={12} />
         </clipPath>
         <filter id="s1" x="-20%" y="-30%" width="140%" height="180%">
-          <feDropShadow dx={0} dy={8} stdDeviation={11} floodColor="var(--color-green-11)" floodOpacity={0.16} />
+          <feDropShadow
+            dx={0}
+            dy={8}
+            stdDeviation={11}
+            floodColor="var(--color-green-11)"
+            floodOpacity={0.16}
+          />
         </filter>
       </defs>
       <g clipPath="url(#c1)">
@@ -31,7 +37,7 @@ export function AccountIllustration(props: SVGProps<SVGSVGElement>) {
         stroke="var(--color-brand)"
         strokeOpacity={0.14}
       />
-      <g className="mv">
+      <g className="transition-transform duration-350 ease-[cubic-bezier(.2,.8,.3,1)] group-hover:-translate-y-1.5">
         <rect x={121} y={30} width={238} height={40} rx={20} fill="var(--color-white)" filter="url(#s1)" />
         <g transform="translate(145.0 50)" fill="none" stroke="var(--color-brand)" strokeWidth={1.8}>
           <path d="M-8.5-6H8.5V6H-8.5ZM-8.5-6 0 1 8.5-6" />
@@ -40,7 +46,7 @@ export function AccountIllustration(props: SVGProps<SVGSVGElement>) {
           {'Confirmez votre e-mail'}
         </text>
       </g>
-      <g className="mv">
+      <g className="transition-transform duration-350 ease-[cubic-bezier(.2,.8,.3,1)] group-hover:-translate-y-1.5">
         <rect x={147} y={80} width={186} height={40} rx={20} fill="var(--color-white)" filter="url(#s1)" />
         <g transform="translate(171.0 100)" fill="none" stroke="var(--color-brand)" strokeWidth={1.8}>
           <path
@@ -62,7 +68,7 @@ export function AccountIllustration(props: SVGProps<SVGSVGElement>) {
       <g transform="translate(92 158) scale(0.17699115044247787) translate(0 93)">
         <use href="#hm" />
       </g>
-      <text className="m" x={120} y={173} fill="var(--color-sage-39)">
+      <text className="font-mono text-[14px] font-medium" x={120} y={173} fill="var(--color-sage-39)">
         {'portail / awa'}
       </text>
       <text x={92} y={212} fontSize={22} fontWeight={500} fill="var(--color-sage-6)">
@@ -96,7 +102,13 @@ export function AccountIllustration(props: SVGProps<SVGSVGElement>) {
       <text x={92} y={341} fontSize={17} fontWeight={400} fill="var(--color-sage-6)">
         {'Clé API'}
       </text>
-      <text className="m" x={388} y={341} fill="var(--color-sage-6)" textAnchor="end">
+      <text
+        className="font-mono text-[14px] font-medium"
+        x={388}
+        y={341}
+        fill="var(--color-sage-6)"
+        textAnchor="end"
+      >
         {'pk_live_••••'}
       </text>
       <path d="M92 356H388" stroke="var(--color-sage-91)" strokeWidth={1.3} />

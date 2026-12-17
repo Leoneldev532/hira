@@ -8,8 +8,14 @@ interface Block {
   words: HTMLElement[]
 }
 
-const TEXT_SELECTOR = 'h2,.lead,h3,p,.pl li span,#faql summary'
-const EXCLUDED = '.stage,.crop,.app,.px,svg,[aria-hidden=true]'
+const TEXT_SELECTOR = 'h2,h3,p,[data-reveal]'
+/** Zones où le texte reste fixe : téléphones, portail, prix animés, illustrations. */
+const EXCLUDED = '[data-static],svg,[aria-hidden=true]'
+
+/** Mot en cours d'allumage : dégradé qui avance avec `--p` (position) et `--s` (largeur du faisceau). */
+const WORD_CLASS =
+  '[--lu:var(--color-mint-lit)] bg-[linear-gradient(102deg,currentColor_calc(var(--p,-9999px)-var(--s,1px)),var(--lu)_calc(var(--p,-9999px)-var(--s,1px)*.55),transparent_var(--p,-9999px))] bg-clip-text [-webkit-text-fill-color:transparent]'
+const NIGHT_WORD_CLASS = `${WORD_CLASS} [--lu:var(--color-green-75)]`
 
 const easeInOut = (v: number) => v * v * v * (v * (v * 6 - 15) + 10)
 
@@ -34,7 +40,7 @@ const splitWords = (section: Element): Block[] => {
       const node = walker.currentNode as Text
       if (node.data.trim()) nodes.push(node)
     }
-    const night = element.closest('.duo2 article+article')
+    const night = element.closest('[data-night]')
     nodes.forEach((node) => {
       // Dans une ligne flexible ou en grille, les mots restent groupés dans un seul élément.
       const parent = node.parentNode as Element
@@ -48,7 +54,7 @@ const splitWords = (section: Element): Block[] => {
         if (!part) return
         if (/^[ \n\t]+$/.test(part)) return void fragment.append(part)
         const word = document.createElement('lu-m')
-        if (night) word.className = 'nuit'
+        word.className = night ? NIGHT_WORD_CLASS : WORD_CLASS
         word.textContent = part
         fragment.append(word)
         words.push(word)

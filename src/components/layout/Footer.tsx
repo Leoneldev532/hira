@@ -1,4 +1,5 @@
 import { links } from '../../data/links'
+import { Logo } from '../ui/Logo'
 import metaBadge from '../../assets/meta-tech-provider.png'
 
 interface FooterColumn {
@@ -46,30 +47,45 @@ const COLUMNS: FooterColumn[] = [
 
 export function Footer() {
   return (
-    <footer>
-      <div className="w">
-        <div className="ft">
-          <div>
-            <a className="logo" href="#hero">
-              Hira
-            </a>
-            <p>Vos messages passent par la Cloud API officielle de WhatsApp.</p>
-            <img className="mtp" src={metaBadge} width={732} height={136} alt="Meta Tech Provider" />
+    <footer className="bg-black py-14 text-white">
+      <div className="mx-auto w-full max-w-[1240px] px-10 max-[767px]:px-5">
+        <div className="grid grid-cols-[minmax(0,1.6fr)_repeat(4,minmax(0,1fr))] gap-x-8 gap-y-12 max-[860px]:grid-cols-2">
+          <div className="max-[860px]:col-span-full">
+            <Logo />
+            <p className="mt-2.5 max-w-[30ch] text-[14px] leading-[21px] text-neutral-82">
+              Vos messages passent par la Cloud API officielle de WhatsApp.
+            </p>
+            <img
+              className="mt-5 block h-auto w-[171px]"
+              src={metaBadge}
+              width={732}
+              height={136}
+              alt="Meta Tech Provider"
+            />
           </div>
           {COLUMNS.map((column) => (
             <div key={column.title}>
-              <h3>{column.title}</h3>
+              <h3 className="mb-3 font-mono text-[12px] leading-4 font-normal tracking-[.6px] text-white-a50 uppercase">
+                {column.title}
+              </h3>
               <ul>
                 {column.links.map((link) => (
                   <li key={link.label}>
-                    <a href={link.href}>{link.label}</a>
+                    <a
+                      className="inline-flex min-h-8 items-center font-mono text-[14px] leading-5 font-normal tracking-[-.154px] text-neutral-82 uppercase no-underline hover:text-white hover:underline max-[767px]:min-h-10"
+                      href={link.href}
+                    >
+                      {link.label}
+                    </a>
                   </li>
                 ))}
               </ul>
             </div>
           ))}
         </div>
-        <p className="leg">© 2026 LocalTech Studio LLC</p>
+        <p className="mt-12 max-w-[30ch] text-[14px] leading-[21px] text-neutral-82">
+          © 2026 LocalTech Studio LLC
+        </p>
       </div>
     </footer>
   )

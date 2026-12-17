@@ -14,13 +14,16 @@ import { HiraSymbol } from './components/ui/HiraMark'
 export default function App() {
   return (
     <>
-      <a className="skip" href="#main">
+      <a
+        className="absolute -left-[999px] focus:top-3 focus:left-3 focus:z-30 focus:bg-white focus:p-2.5"
+        href="#main"
+      >
         Aller au contenu
       </a>
       <Header />
-      <main id="main">
+      <main id="main" className="overflow-x-clip">
         <Hero />
-        <div className="fr">
+        <div className="mx-auto w-full max-w-[1240px] overflow-x-clip border-x border-ink-a10 bg-white">
           <HiraSymbol />
           <HowItWorks />
           <Developers />
@@ -30,7 +33,7 @@ export default function App() {
           <Pricing />
           <Faq />
           <FinalCta />
-          <div className="end" />
+          <div className="h-12 border-t border-ink-a10 max-[767px]:h-8" />
         </div>
       </main>
       <Footer />

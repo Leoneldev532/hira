@@ -97,10 +97,22 @@ export function Junction({ handle }: JunctionProps) {
   }, [handle, lineGradient, glowGradient])
 
   return (
-    <div className="lnk" aria-hidden="true" ref={box}>
-      <svg width="100%" height="30">
-        <path className="l" ref={line} stroke={`url(#${lineGradient})`} />
-        <path className="g" ref={glow} stroke={`url(#${glowGradient})`} />
+    <div
+      className="pointer-events-none absolute inset-x-0 top-[-1px] z-2 h-[30px]"
+      aria-hidden="true"
+      ref={box}
+    >
+      <svg className="block overflow-visible" width="100%" height="30">
+        <path
+          className="fill-none [stroke-linecap:round] [stroke-linejoin:round]"
+          ref={line}
+          stroke={`url(#${lineGradient})`}
+        />
+        <path
+          className="fill-none stroke-[1.6] opacity-0 [stroke-linecap:round] [stroke-linejoin:round]"
+          ref={glow}
+          stroke={`url(#${glowGradient})`}
+        />
         <defs>
           <linearGradient id={lineGradient} gradientUnits="userSpaceOnUse" x1={0} x2={1}>
             {LINE_COLORS.map((color, i) => (
