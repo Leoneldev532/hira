@@ -1,0 +1,134 @@
+/* Hero : le titre est le message qui sort du téléphone */
+#hero {
+  background:var(--brand);
+}
+#hero::after {
+  display:none;
+}
+#sig {
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  width:100%;
+  height:100%;
+}
+.hg {
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  min-height:clamp(700px,100svh,880px);
+  padding-block:96px 48px;
+}
+.hnd {
+  position:absolute;
+  right:calc(50% + 100px);
+  bottom:44px;
+  width:max(1000px,50vw);
+  max-width:none;
+  height:auto;
+  transform-origin:60% 60%;
+}
+.say {
+  position:relative;
+  width:min(50% + 50px,650px);
+  margin-top:-56px;
+}
+.big {
+  position:relative;
+  padding:28px 30px 48px 34px;
+  border-radius:0 22px 22px 22px;
+  background:var(--white);
+  color:var(--sage-8);
+  transform-origin:0 0;
+}
+.big::before {
+  content:"";
+  position:absolute;
+  top:0;
+  left:-23px;
+  width:26px;
+  height:37px;
+  background:var(--white);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 13'%3E%3Cpath d='M9 0H2.7C.8 0 .2 1.3 1.3 2.8L7 10.3C7.6 11.1 8 12 8 13H9Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 13'%3E%3Cpath d='M9 0H2.7C.8 0 .2 1.3 1.3 2.8L7 10.3C7.6 11.1 8 12 8 13H9Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+}
+#hero .big h1 {
+  font-size:53px;
+  line-height:60px;
+  letter-spacing:-.032em;
+  white-space:normal;
+  text-wrap:wrap;
+}
+.w3 {
+  display:inline-block;
+}
+.big h1 s {
+  display:none;
+}
+.big time {
+  position:absolute;
+  right:26px;
+  bottom:18px;
+  font-size:18px;
+  line-height:22px;
+  color:var(--sage-8-a60);
+}
+.big .dots {
+  left:34px;
+  top:34px;
+  bottom:auto;
+  gap:10px;
+  opacity:0;
+}
+.big .dots s {
+  width:15px;
+  height:15px;
+}
+#hero .what {
+  margin-top:32px;
+}
+#hero .acts {
+  margin-top:24px;
+}
+#hero .what {
+  color:var(--white-a82);
+  max-width:none;
+}
+#hero .btn {
+  background:var(--white);
+  color:var(--ink);
+  border-color:var(--white);
+}
+#hero .btn:hover {
+  background:var(--mint-light);
+  border-color:var(--mint-light);
+  color:var(--green-10);
+}
+#hero .btn.l {
+  background:none;
+  color:var(--white);
+  border-color:var(--white-a45);
+}
+#hero .btn.l:hover {
+  background:var(--brand-deep);
+  color:var(--white);
+  border-color:var(--white);
+}
+#hero .btn:focus-visible {
+  outline:2px solid var(--mint-light);
+  outline-offset:3px;
+  box-shadow:none;
+}
+header.on,header:not(.on):not(.lt):has(nav.open) {
+  --hb:var(--brand)!important;
+}
+header:not(.lt) .cta .btn:not(.o) {
+  background:var(--white);
+  border-color:var(--white);
+  color:var(--ink);
+}
+header:not(.lt) .cta .btn:not(.o):hover {
+  background:var(--mint-light);
+  border-color:var(--mint-light);
+}

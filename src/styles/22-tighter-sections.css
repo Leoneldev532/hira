@@ -1,0 +1,23 @@
+/* Sections plus proches */
+.fr .band,.fr #how,.fr #faq {
+  padding-block:64px;
+}
+.fr>#final {
+  min-height:460px;
+  padding-block:72px;
+}
+.fr>.end {
+  height:48px;
+}
+@media(max-width:767px) {
+  .fr .band,.fr #how,.fr #faq {
+    padding-block:48px;
+  }
+  .fr>#final {
+    min-height:420px;
+    padding-block:56px;
+  }
+  .fr>.end {
+    height:32px;
+  }
+}

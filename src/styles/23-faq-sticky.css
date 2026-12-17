@@ -1,0 +1,8 @@
+/* Questions : le titre reste en place pendant que la liste monte */
+@media(min-width:861px) {
+  .fq>h2 {
+    position:sticky;
+    top:112px;
+    align-self:start;
+  }
+}

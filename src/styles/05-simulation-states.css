@@ -1,0 +1,239 @@
+/* États de la simulation */
+.ph.lk .lock {
+  opacity:1;
+}
+.ph.lk .app2 {
+  opacity:0;
+  transform:scale(.94);
+}
+.ph.lk .sb {
+  color:var(--white);
+}
+.ph.nw .nt {
+  opacity:1;
+  transform:none;
+}
+.ph.nw {
+  animation:buzz .34s linear;
+}
+@keyframes buzz {
+  20% {
+    transform:translateX(-2px);
+  }
+  40% {
+    transform:translateX(2px);
+  }
+  60% {
+    transform:translateX(-2px);
+  }
+  80% {
+    transform:translateX(1px);
+  }
+}
+.tst {
+  position:relative;
+  z-index:2;
+  width:min(500px,100%);
+  margin-block:auto;
+  padding:14px 16px 16px;
+  background:var(--white);
+  border:1px solid var(--ln);
+  border-radius:10px;
+  box-shadow:0 18px 36px -8px var(--green-8-a20);
+}
+.tst>div {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.tst>div>svg {
+  flex:none;
+  width:32px;
+  height:32px;
+}
+.tst b {
+  display:block;
+  font-size:16px;
+  font-weight:500;
+  line-height:1.3;
+}
+.tst small {
+  display:block;
+  font-size:14px;
+  line-height:1.35;
+  color:var(--mut);
+}
+#bars {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:3px;
+  margin-top:13px;
+}
+#bars li {
+  font-size:13px;
+  color:var(--mut);
+}
+#bars li::before {
+  content:"";
+  display:block;
+  height:6px;
+  margin-bottom:5px;
+  background:var(--sage-92);
+  transition:background .3s;
+}
+#bars li:first-child::before {
+  border-radius:3px 0 0 3px;
+}
+#bars li:last-child::before {
+  border-radius:0 3px 3px 0;
+}
+#bars .on {
+  color:var(--black);
+}
+#bars .on::before {
+  background:var(--mint,var(--mint));
+}
+.ex {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:16px;
+}
+.ex li {
+  display:grid;
+  grid-template-columns:44px minmax(0,1fr);
+  gap:16px;
+  align-items:start;
+  border:1px solid var(--ln);
+  border-radius:14px;
+  padding:22px 24px;
+  color:var(--mut);
+  font-size:16px;
+}
+.ex svg {
+  width:44px;
+  height:44px;
+  padding:9px;
+  border-radius:8px;
+  background:var(--green-92);
+  fill:none;
+  stroke:var(--g);
+  stroke-width:1.6;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.ex b {
+  display:block;
+  font-size:18px;
+  font-weight:500;
+  color:var(--black);
+  margin-bottom:4px;
+}
+@media(max-width:940px) {
+  .duo,.ex {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .stage {
+    border-left:0;
+    border-top:1px solid var(--ln);
+  }
+}
+@media(max-width:420px) {
+  .fld {
+    grid-template-columns:20px minmax(0,1fr) minmax(0,112px);
+    gap:10px;
+    padding-left:12px;
+  }
+  .stage {
+    padding-inline:12px;
+  }
+}
+#final {
+  display:flex;
+  align-items:center;
+  min-height:clamp(460px,46vw,620px);
+  padding:64px 0;
+  text-align:center;
+  background:var(--green-91) var(--mesh) center/100% 100%;
+}
+#final h2 {
+  max-width:20ch;
+  margin-inline:auto;
+}
+#final h2 span {
+  color:var(--g);
+}
+#final .lead {
+  max-width:44ch;
+  margin-inline:auto;
+  color:var(--sage-27);
+}
+#final .acts {
+  justify-content:center;
+  margin-top:36px;
+}
+#final .btn {
+  min-height:52px;
+  padding:12px 22px;
+}
+#final .btn.l {
+  border-color:var(--sage-83-2);
+}
+#final .btn.l:hover {
+  border-color:var(--black);
+}
+.fr>.end {
+  height:clamp(40px,5vw,72px);
+  border-top:1px solid var(--line);
+}
+@media(max-width:700px) {
+  #final {
+    background-size:auto 100%;
+  }
+}
+footer {
+  background:var(--black);
+  color:var(--white);
+  padding-block:56px 36px;
+}
+.ft {
+  display:grid;
+  grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));
+  gap:36px 28px;
+}
+.ft h3 {
+  font-size:16px;
+  margin-bottom:8px;
+}
+.ft li a {
+  display:inline-flex;
+  align-items:center;
+  min-height:40px;
+  font-size:15px;
+  color:var(--neutral-82);
+  text-decoration:none;
+}
+.ft li a:hover {
+  color:var(--white);
+  text-decoration:underline;
+}
+.ft p,.leg {
+  font-size:15px;
+  color:var(--neutral-82);
+  margin-top:10px;
+  max-width:30ch;
+}
+.leg {
+  margin-top:48px;
+}
+@media(max-width:860px) {
+  .ft {
+    grid-template-columns:1fr 1fr;
+  }
+  .ft>div:first-child {
+    grid-column:1/-1;
+  }
+}
+:root {
+  --mesh:url(../assets/degrade-large.jpg);
+}

@@ -1,0 +1,27 @@
+/* Cartes : 18 puis 16 px, boutons internes arrondis à 8 px */
+.cut h3,.ex b,.more h3,.pan h3,.est h3 {
+  font-size:18px;
+  line-height:27px;
+  letter-spacing:-.198px;
+  font-weight:400;
+}
+.cut p,.ex li,.more p,.pan p,.pl>p,.pl li,dd {
+  font-size:16px;
+  line-height:24px;
+  letter-spacing:-.176px;
+}
+.cut p,.more p,.ex li,.pan p {
+  color:var(--ink-a60);
+}
+.cut p,.cut {
+  margin-top:0;
+  gap:32px 40px;
+}
+.snd,.cp {
+  min-height:45.6px;
+  padding:12px 20px;
+  border-radius:0;
+}
+.cp {
+  border-color:var(--bl);
+}

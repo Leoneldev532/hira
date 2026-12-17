@@ -1,0 +1,121 @@
+/* Palette de la page : toutes les couleurs sont définies ici, une seule fois.
+   Les autres feuilles de style ne contiennent aucun code couleur : elles utilisent var(--nom).
+   Nom = famille + luminosité (sage-91 = gris teinté de vert, très clair). */
+:root {
+  /* Marque et couleurs nommées */
+  --black: #000000;
+  --brand: #005e4d;
+  --brand-deep: #00513f;
+  --brand-tint: #d9f3ec;
+  --ink: #0f0f0f;
+  --mint: #00c29a;
+  --mint-light: #5fe6c6;
+  --mint-lit: #00dca8;
+  --white: #ffffff;
+  /* Gris neutres */
+  --neutral-97: #f6f7f7;
+  --neutral-96: #f6f6f6;
+  --neutral-95: #f3f4f4;
+  --neutral-91: #e7e9e8;
+  --neutral-82: #d0d0d0;
+  --neutral-80: #c9cfcc;
+  --neutral-65: #a3aba8;
+  --neutral-56: #8b9591;
+  --neutral-51: #7d8683;
+  --neutral-46: #717a77;
+  --neutral-42: #66716d;
+  --neutral-37: #59625f;
+  /* Gris teintés de vert */
+  --sage-97: #f8f9f9;
+  --sage-96: #f4f6f5;
+  --sage-96-2: #f4f7f6;
+  --sage-95: #f1f3f2;
+  --sage-95-2: #eef4f2;
+  --sage-94: #eef1f0;
+  --sage-92: #e8ecea;
+  --sage-92-2: #e7efeb;
+  --sage-91: #e6ebe9;
+  --sage-91-2: #e3efec;
+  --sage-90: #e4e8e6;
+  --sage-88: #dde3e0;
+  --sage-85: #d5dad8;
+  --sage-83: #cfd6d3;
+  --sage-83-2: #cfdad6;
+  --sage-75: #b9c6c1;
+  --sage-74: #b9c2be;
+  --sage-39: #5d6a66;
+  --sage-32: #4b5754;
+  --sage-31: #4a5450;
+  --sage-27: #3c4d47;
+  --sage-24: #39413e;
+  --sage-23: #33403b;
+  --sage-22: #31413c;
+  --sage-17: #26332f;
+  --sage-16: #24302c;
+  --sage-16-2: #1f332d;
+  --sage-15: #232b28;
+  --sage-11: #14231f;
+  --sage-9: #141817;
+  --sage-8: #0f1a17;
+  --sage-7: #0f1714;
+  --sage-6: #0b1210;
+  --sage-5: #0c0f0e;
+  --sage-4: #080a09;
+  --sage-3: #070908;
+  --sage-2: #050706;
+  /* Verts */
+  --green-94: #eaf6f2;
+  --green-92: #e3f4ef;
+  --green-91: #d6faf0;
+  --green-89: #d5f3eb;
+  --green-78: #a9e6d7;
+  --green-75: #7dffdc;
+  --green-43: #2fae92;
+  --green-32: #00a583;
+  --green-23: #00755f;
+  --green-20: #11573f;
+  --green-13: #12302a;
+  --green-11: #00382e;
+  --green-10: #062b24;
+  /* Bleus */
+  --blue-25: #27405a;
+  --blue-22: #22364c;
+  --blue-7: #0b1218;
+  /* Ambre */
+  --amber-83: #ffd9a8;
+  --amber-18: #5b2c00;
+  /* Tons chauds */
+
+  /* Couleurs transparentes (même teinte, opacité donnée par le suffixe -aNN, en %) */
+  --black-a50: rgba(0,0,0,.5);
+  --brand-a25: rgba(0,94,77,.25);
+  --brand-a34: rgba(0,94,77,.34);
+  --brand-a50: rgba(0,94,77,.5);
+  --brand-a55: rgba(0,94,77,.55);
+  --brand-a90: rgba(0,94,77,.9);
+  --green-11-a20: rgba(0,56,46,.2);
+  --green-11-a28: rgba(0,56,46,.28);
+  --green-11-a35: rgba(0,56,46,.35);
+  --green-14-a45: rgba(0,70,57,.45);
+  --green-14-a50: rgba(0,70,57,.5);
+  --green-8-a20: rgba(0,40,30,.2);
+  --green-8-a22: rgba(0,40,30,.22);
+  --ink-a10: rgba(15,15,15,.1);
+  --ink-a20: rgba(15,15,15,.2);
+  --ink-a28: rgba(15,15,15,.28);
+  --ink-a55: rgba(15,15,15,.55);
+  --ink-a60: rgba(15,15,15,.6);
+  --ink-a65: rgba(15,15,15,.65);
+  --sage-6-2-a13: rgba(11,20,16,.13);
+  --sage-8-a60: rgba(15,26,23,.6);
+  --white-a28: rgba(255,255,255,.28);
+  --white-a30: rgba(255,255,255,.3);
+  --white-a45: rgba(255,255,255,.45);
+  --white-a50: rgba(255,255,255,.5);
+  --white-a82: rgba(255,255,255,.82);
+  --white-a94: rgba(255,255,255,.94);
+
+  /* Signal lumineux du héros (lu par le canvas) */
+  --signal-lit: #5ff0cd;
+  --signal-dim: #bef0e1;
+}

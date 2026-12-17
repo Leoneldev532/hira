@@ -1,0 +1,16 @@
+/* Une seule colonne, du header au pied de page */
+.logo {
+  padding-left:0!important;
+  margin-left:-1px;
+}
+.bar {
+  padding-inline:calc(var(--pad) - 1px);
+}
+.fr .w {
+  padding-inline:calc(var(--pad) - 1px);
+}
+@media(max-width:1239px) {
+  .bar {
+    padding-inline:calc(var(--pad) - 9px);
+  }
+}

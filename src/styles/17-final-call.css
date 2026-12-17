@@ -1,0 +1,45 @@
+/* Appel final : le même dégradé que la messagerie (rubans, verts, grain), en dérive lente */
+#final {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background:var(--green-91);
+}
+#final .lead {
+  color:var(--sage-16-2);
+}
+#final .btn.l {
+  border-color:var(--ink-a28);
+}
+.aur {
+  position:absolute;
+  inset:-6% -6% -3%;
+  z-index:-1;
+  background:var(--mesh) 50% 100%/cover;
+  animation:aur 22s ease-in-out infinite alternate;
+  animation-play-state:paused;
+}
+.aur.go {
+  animation-play-state:running;
+}
+@keyframes aur {
+  from {
+    transform:translate(-2.5%,0);
+  }
+  50% {
+    transform:translate(1%,-1.5%) scale(1.05);
+  }
+  to {
+    transform:translate(3%,.5%) scale(1.03);
+  }
+}
+@media(max-width:700px) {
+  .aur {
+    background-position:78% 100%;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .aur {
+    animation:none;
+  }
+}
